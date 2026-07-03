@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit bootstrap="vendor/autoload.php" colors="true">
+    <testsuites>
+        <testsuite name="App Tests">
+            <directory>tests</directory>
+        </testsuite>
+    </testsuites>
+
+    <source>
+        <include>
+            <directory suffix=".php">/var/www/html/public/classes</directory>
+            <directory suffix=".php">/var/www/html/public/controllers</directory>
+            <file>/var/www/html/public/DatabaseTable.php</file>
+        </include>
+    </source>
+
+    <coverage>
+        <report>
+            <html outputDirectory="coverage-report"/>
+        </report>
+    </coverage>
+</phpunit>

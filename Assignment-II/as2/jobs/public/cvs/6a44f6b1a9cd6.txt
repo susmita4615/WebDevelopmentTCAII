@@ -1,0 +1,40 @@
+Submission in google drive:
+
+-Create a folder with your name on it and id:
+ eg: SUSMITA TAMANG  20251125
+
+-Put all your files inside it:
+ 1. Technical Report.pdf
+ 2. Source code.docx
+ 3. Project file . zip
+ 4. Video link.txt
+
+-Zip your root folder (folder of step 1), then submit the zip file.
+
+1. Tecnical report file in pdf of minimum 2000 words.
+   -Cover Page
+   -Table Of Content
+   -Abstract:
+     [Write per as the guideline]
+   -References:
+
+2. One wordfile containing containing all source code
+
+3. A zip file called CSY2094PSA2_YourID.zip containing the Intellij project folder and all associated
+sub-folders for all source code (.java), compiled files (.class) and IDE project files.
+
+4.Video demo of your system: create a notepad with name [video link]
+  -Run your application
+  -Briefly describe your project
+  -Show the performance of CRUD operation, searching and reporting
+  -Say goodbye 
+
+
+Project Requirements at least (PASS)
+ - develop GUI with java fx or java swing
+ - connect your project to database
+ - perform CRUD
+ - Report: search any report
+
+System Architecture ma kun programminglanguage, database and GUI use gareko lekhnu parxa 
+
